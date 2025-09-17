@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chris Brown | Professional Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">CB</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" aria-label="Toggle dark mode">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <div class="hamburger">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Chris Brown</span></h1>
+                <p class="hero-subtitle">Cisco Senior Network Consulting Engineer</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-placeholder"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Hello! I'm Chris, a seasoned network consulting engineer specializing in designing, deploying, and optimizing secure, scalable, and highly available enterprise networks. I partner with stakeholders to translate business outcomes into resilient architectures.</p>
+                    <p>My expertise spans campus, data center, and WAN—covering routing, switching, security, and automation. I’m passionate about network programmability and observability to deliver consistent, reliable user experiences.</p>
+                    <div class="skills">
+                        <h3>Skills & Technologies</h3>
+                        <div class="skills-container">
+                            <span class="skill-tag">Cisco IOS/NX-OS</span>
+                            <span class="skill-tag">BGP</span>
+                            <span class="skill-tag">OSPF</span>
+                            <span class="skill-tag">MPLS</span>
+                            <span class="skill-tag">SD-WAN (Viptela)</span>
+                            <span class="skill-tag">Cisco ACI</span>
+                            <span class="skill-tag">Network Security</span>
+                            <span class="skill-tag">Firewalls</span>
+                            <span class="skill-tag">IPSec/VPN</span>
+                            <span class="skill-tag">QoS</span>
+                            <span class="skill-tag">Automation (Python/Ansible)</span>
+                            <span class="skill-tag">Wireshark</span>
+                            <span class="skill-tag">Monitoring/Telemetry</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume">
+        <div class="container">
+            <h2 class="section-title">Resume</h2>
+            <div class="resume-grid">
+                <div class="resume-card">
+                    <h3>Experience</h3>
+                    <ul class="timeline">
+                        <li>
+                            <span class="timeline-date">Cisco — Present</span>
+                            <h4>Senior Network Consulting Engineer</h4>
+                            <p>Architect and deliver enterprise networking solutions across campus, data center, and WAN with a focus on security, automation, and observability.</p>
+                        </li>
+                        <li>
+                            <span class="timeline-date">Previous Roles</span>
+                            <h4>Network Engineer / Consultant</h4>
+                            <p>Led migrations, designed multi-site networks, implemented BGP/OSPF, and automated workflows using Python/Ansible.</p>
+                        </li>
+                    </ul>
+                    <a class="btn btn-primary" href="#" aria-label="Download Resume">Download PDF</a>
+                </div>
+                <div class="resume-card">
+                    <h3>Certifications</h3>
+                    <ul class="badges">
+                        <li>CCNP Enterprise</li>
+                        <li>CCNP Data Center</li>
+                        <li>DevNet Associate</li>
+                        <li>ITIL Foundation</li>
+                    </ul>
+                </div>
+                <div class="resume-card">
+                    <h3>Core Competencies</h3>
+                    <ul class="bulleted">
+                        <li>Network Architecture & Design</li>
+                        <li>Routing & Switching</li>
+                        <li>Zero Trust & Segmentation</li>
+                        <li>SD-WAN & Campus Fabric</li>
+                        <li>Automation & CI/CD</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image" style="background-color: #f0f0f0;"></div>
+                    <h3>Global SD-WAN Rollout</h3>
+                    <p>Designed and deployed a multi-region SD-WAN (Viptela) with application-aware routing, reducing latency by 30% and improving resiliency.</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Project</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background-color: #f0f0f0;"></div>
+                    <h3>Data Center EVPN/VXLAN</h3>
+                    <p>Implemented ACI/EVPN fabrics for east-west scalability and micro-segmentation, enabling active-active multi-DC operations.</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Project</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image" style="background-color: #f0f0f0;"></div>
+                    <h3>Network Automation Toolkit</h3>
+                    <p>Developed Python/Ansible playbooks and CI pipelines to validate configs, run pre/post checks, and auto-generate change reports.</p>
+                    <div class="project-links">
+                        <a href="#" class="project-link">View Project</a>
+                        <a href="#" class="project-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="container">
+            <h2 class="section-title">Blog</h2>
+            <div class="projects-grid">
+                <article class="blog-card">
+                    <h3>Designing for Resiliency: BGP and SD-WAN</h3>
+                    <p>Guiding principles and patterns I use to achieve deterministic failover and application-aware path selection.</p>
+                    <a href="#" class="project-link">Read More</a>
+                </article>
+                <article class="blog-card">
+                    <h3>From CLI to Pipeline: Network Automation</h3>
+                    <p>How I build repeatable workflows with Python, Ansible, and CI to reduce risk and increase velocity.</p>
+                    <a href="#" class="project-link">Read More</a>
+                </article>
+                <article class="blog-card">
+                    <h3>Zero Trust in the Enterprise</h3>
+                    <p>Segmentation strategies, identity, and policy enforcement to protect users and workloads at scale.</p>
+                    <a href="#" class="project-link">Read More</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's Connect</h3>
+                    <p>I'm currently open to new opportunities and interesting projects. Feel free to reach out if you'd like to collaborate or just say hello!</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="year"></span> Chris Brown. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
